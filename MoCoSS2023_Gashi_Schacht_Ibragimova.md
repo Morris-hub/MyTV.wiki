@@ -8,4 +8,4 @@ Wireframes:
 
 UI/UX:
 
-![image](https://user-images.githubusercontent.com/115987533/232101949-94198324-d900-493b-b5ab-2f0633c9dd2e.png)
+<img width="570" alt="Screenshot 2023-05-04 at 11 08 12" src="https://user-images.githubusercontent.com/115987533/236160449-2aabe4a3-12ea-4075-99a6-3052f3929838.png">
