@@ -10,5 +10,6 @@ UI/UX:
 
 <img width="594" alt="Screenshot 2023-05-04 at 11 13 01" src="https://user-images.githubusercontent.com/115987533/236161510-1ca75e81-8380-4c6c-a7af-7da1b5b0d239.png">
 
-![image](https://user-images.githubusercontent.com/115987533/236164443-325ea064-48b5-45ce-bb66-6c1e57dd357c.png)
+<img width="552" alt="Screenshot 2023-05-04 at 11 24 57" src="https://user-images.githubusercontent.com/115987533/236164789-227a9209-c369-4a57-842e-de300a48ebee.png">
+
 
